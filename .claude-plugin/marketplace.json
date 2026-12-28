@@ -1,0 +1,12 @@
+{
+  "name": "plotweaver",
+  "owner": { "name": "PlotWeaver", "url": "https://www.plotweaver.app" },
+  "description": "PlotWeaver plugins for building voice apps and agents in African languages.",
+  "plugins": [
+    {
+      "name": "plotweaver-voice",
+      "source": "./",
+      "description": "Build voice apps and agents that speak and understand Yorùbá, Hausa, Igbo, Pidgin and English with PlotWeaver."
+    }
+  ]
+}

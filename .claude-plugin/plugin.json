@@ -1,0 +1,26 @@
+{
+  "name": "plotweaver-voice",
+  "version": "1.0.0",
+  "description": "Build voice apps and agents that speak and understand Yorùbá, Hausa, Igbo, Nigerian Pidgin and Nigerian English: quiz games, talking apps, podcasts, tutors and voice agents, from idea to a live link, using PlotWeaver text to speech, speech to text and translation.",
+  "author": {
+    "name": "PlotWeaver",
+    "url": "https://www.plotweaver.app"
+  },
+  "homepage": "https://go.plotweaver.app/gallery/skill",
+  "repository": "https://github.com/plotweaver-examples/plotweaver-voice",
+  "keywords": [
+    "voice",
+    "text to speech",
+    "speech to text",
+    "translation",
+    "voice agent",
+    "voice game",
+    "yoruba",
+    "hausa",
+    "igbo",
+    "pidgin",
+    "african languages",
+    "nigeria"
+  ],
+  "license": "MIT"
+}
