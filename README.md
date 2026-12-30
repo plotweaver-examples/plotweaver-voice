@@ -2,7 +2,7 @@
 
 Build voice apps and agents that speak and understand Yorùbá, Hausa, Igbo, Nigerian Pidgin and Nigerian English, by describing what you want to Claude or Codex.
 
-AI coding agents can build a voice app in an afternoon, but out of the box the voices sound foreign in Nigerian languages, speech that mixes languages ("Ẹ kú àárọ̀, I want to check my balance") comes back broken, and the agent doesn't know the traps: one-word translations that go wrong, prices that change in translation, a Pidgin "I" read as "e". This plugin gives the agent [PlotWeaver](https://www.plotweaver.app), a working app shape, and what we learned building real voice apps, so the first version already sounds right.
+AI coding agents can build a voice app in an afternoon, but out of the box they don't know how to make Nigerian languages sound natural: which voices suit the app, how to handle speech that mixes languages ("Ẹ kú àárọ̀, I want to check my balance"), and habits like translating full sentences and keeping prices and names as they are. This plugin gives the agent [PlotWeaver](https://www.plotweaver.app), a working app shape, and what we learned building real voice apps, so the first version already sounds right.
 
 ## How it works
 

@@ -71,7 +71,7 @@ Then tell them, in one line, that they can put it in the PlotWeaver gallery at h
 
 ## When something goes wrong
 
-- Voice sounds flat or wrong for Pidgin: see the voice choices in `references/voice-craft.md`.
-- "I" read as "e" in Pidgin: spell it "Ai" in the text sent to speech only (shown text stays "I"). Details in `references/voice-craft.md`.
+- Choosing a voice for Pidgin: see the voice tips in `references/voice-craft.md`.
+- Pidgin "I": spell it "Ai" in the text sent to speech only (shown text stays "I"). Details in `references/voice-craft.md`.
 - Long text: split it. Speech takes up to 5,000 characters, translation 2,000, but shorter is faster and safer.
 - Anything not covered here: the full API guide is at https://api.plotweaver.app/v1/docs.md.
