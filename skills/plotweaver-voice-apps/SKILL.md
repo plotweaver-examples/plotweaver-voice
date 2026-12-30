@@ -67,7 +67,7 @@ Make it look good: a clear first screen, one obvious button, and the voice worki
 
 Do the deploy yourself, following `references/ship.md`. With Vercel: run `npx vercel` and tell them a browser window will open where they sign up or log in (one click with GitHub, Google or email). Add the key to Vercel from `.env.local` without printing it, deploy to production, open the live link, and check it works. Then give them the link in one line: "Your app is live at ... Send it to anyone."
 
-Then tell them, in one line, that they can put it in the PlotWeaver gallery at https://go.plotweaver.app/gallery/submit so other builders can find and try it. Offer to write the one-line description and take the screenshot for them.
+Then tell them, in one line, that they can put it in the PlotWeaver gallery at https://gallery.plotweaver.app/submit so other builders can find and try it. Offer to write the one-line description and take the screenshot for them.
 
 ## When something goes wrong
 

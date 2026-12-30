@@ -9,7 +9,7 @@
     "longDescription": "Describe a voice app or agent and get it built, tested and put online: quiz games people answer out loud, apps that read prices or notices to people who can't read, two-host podcasts, tutors and voice agents. Voices sound right in Nigerian languages, speech that mixes languages is understood, and the PlotWeaver key stays on the server.",
     "developerName": "PlotWeaver",
     "category": "Developer Tools",
-    "websiteURL": "https://go.plotweaver.app/gallery/skill",
+    "websiteURL": "https://gallery.plotweaver.app/skill",
     "defaultPrompt": "Make me a quiz game that asks questions out loud in Pidgin and I answer by voice.",
     "brandColor": "#C5FF00",
     "privacyPolicyURL": "https://www.plotweaver.app/privacy",

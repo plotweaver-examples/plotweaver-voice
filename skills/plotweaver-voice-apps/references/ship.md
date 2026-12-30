@@ -15,7 +15,7 @@ Other hosts work the same way: the key goes in the host's environment variables,
 - Add a page title, a description and a share image, so the link looks good when posted.
 
 ## Put it in the gallery
-Submit it at https://go.plotweaver.app/gallery/submit with:
+Submit it at https://gallery.plotweaver.app/submit with:
 - a name and one line on what it does
 - the languages it speaks
 - the live link (public https), and optionally the code and a short demo video

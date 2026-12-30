@@ -26,11 +26,11 @@ The app's browser code never talks to PlotWeaver. It calls the app's own server 
 - A tutor that explains in Hausa and listens to the answer
 - A voice agent or phone line, using the PlotWeaver plugins for LiveKit, Pipecat or Vapi
 
-See what people built at [go.plotweaver.app/gallery](https://go.plotweaver.app/gallery).
+See what people built at [gallery.plotweaver.app](https://gallery.plotweaver.app).
 
 ## Install
 
-**Claude (web, desktop and Claude Code):** download the skill from [go.plotweaver.app/gallery/skill](https://go.plotweaver.app/gallery/skill) and upload it at [claude.ai/customize/skills](https://claude.ai/customize/skills). Skills on your Claude account are also available in Claude Code.
+**Claude (web, desktop and Claude Code):** download the skill from [gallery.plotweaver.app/skill](https://gallery.plotweaver.app/skill) and upload it at [claude.ai/customize/skills](https://claude.ai/customize/skills). Skills on your Claude account are also available in Claude Code.
 
 **Claude Code, as a plugin:**
 
