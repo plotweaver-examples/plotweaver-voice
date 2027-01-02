@@ -2,7 +2,7 @@
 
 Build voice apps and agents that speak and understand Yorùbá, Hausa, Igbo, Nigerian Pidgin and Nigerian English, by describing what you want to Claude or Codex.
 
-AI coding agents can build a voice app in an afternoon, but out of the box they don't know how to make Nigerian languages sound natural: which voices suit the app, how to handle speech that mixes languages ("Ẹ kú àárọ̀, I want to check my balance"), and habits like translating full sentences and keeping prices and names as they are. This plugin gives the agent [PlotWeaver](https://www.plotweaver.app), a working app shape, and what we learned building real voice apps, so the first version already sounds right.
+AI coding agents can build a voice app in an afternoon, but out of the box they don't know how to make Nigerian languages sound natural: which voices suit the app, how to handle speech that mixes languages ("Ẹ kú àárọ̀, I want to check my balance"), and habits like translating full sentences and keeping prices and names as they are. This plugin gives the agent [PlotWeaver](https://go.plotweaver.app/l/skill-md-github), a working app shape, and what we learned building real voice apps, so the first version already sounds right.
 
 ## How it works
 
@@ -26,11 +26,11 @@ The app's browser code never talks to PlotWeaver. It calls the app's own server 
 - A tutor that explains in Hausa and listens to the answer
 - A voice agent or phone line, using the PlotWeaver plugins for LiveKit, Pipecat or Vapi
 
-See what people built at [gallery.plotweaver.app](https://gallery.plotweaver.app).
+See what people built at [gallery.plotweaver.app](https://go.plotweaver.app/l/skill-md-github-3).
 
 ## Install
 
-**Claude (web, desktop and Claude Code):** download the skill from [gallery.plotweaver.app/skill](https://gallery.plotweaver.app/skill) and upload it at [claude.ai/customize/skills](https://claude.ai/customize/skills). Skills on your Claude account are also available in Claude Code.
+**Claude (web, desktop and Claude Code):** download the skill from [gallery.plotweaver.app/skill](https://go.plotweaver.app/l/skill-md-github-4) and upload it at [claude.ai/customize/skills](https://claude.ai/customize/skills). Skills on your Claude account are also available in Claude Code.
 
 **Claude Code, as a plugin:**
 
@@ -45,7 +45,7 @@ Then ask for what you want, for example: "Make me a quiz game that asks question
 
 ## What you need
 
-- A PlotWeaver API key from [app.plotweaver.app](https://app.plotweaver.app). The agent tells you when and where to put it.
+- A PlotWeaver API key from [app.plotweaver.app](https://go.plotweaver.app/l/skill-md-github-2). The agent tells you when and where to put it.
 - A Vercel account, only to put the app online. The agent opens the sign-in for you.
 
 ## What's inside
